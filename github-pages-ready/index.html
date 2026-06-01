@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>송파구 공간 데이터 대시보드</title>
+  <link rel="stylesheet" href="./vendor/leaflet.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side-panel left-panel">
+      <div class="panel-section hero">
+        <p class="eyebrow">South Korea Spatial Dashboard</p>
+        <h1>송파구 데이터 지도</h1>
+        <p class="subcopy">대한민국 배경지도 위에서 송파구의 건축물 현황을 빠르게 비교하고, 필요한 지표만 골라서 볼 수 있도록 구성했습니다.</p>
+        <div class="timestamp" id="updatedAt">데이터 불러오는 중</div>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-head">
+          <h2>지도 제어</h2>
+        </div>
+        <div class="button-row" id="baseMapButtons">
+          <button type="button" class="seg-button active" data-base="Base">기본</button>
+          <button type="button" class="seg-button" data-base="gray">회색</button>
+          <button type="button" class="seg-button" data-base="midnight">야간</button>
+        </div>
+        <div class="button-row dual">
+          <button type="button" class="ghost-button" id="zoomSongpa">송파구 보기</button>
+          <button type="button" class="ghost-button" id="zoomKorea">대한민국 보기</button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-head">
+          <h2>표시 데이터</h2>
+        </div>
+        <div class="control-list">
+          <label class="toggle-row">
+            <input type="checkbox" id="toggleDong" checked>
+            <span>법정동 경계</span>
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" id="toggleParcel">
+            <span>필지 경계</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-head">
+          <h2>지표 선택</h2>
+        </div>
+        <div class="metric-list" id="metricButtons">
+          <button type="button" class="metric-button active" data-metric="dominantUse">
+            <strong>건물 용도</strong>
+            <span>건물별 대표 용도</span>
+          </button>
+          <button type="button" class="metric-button" data-metric="households">
+            <strong>세대수</strong>
+            <span>건물별 세대수</span>
+          </button>
+          <button type="button" class="metric-button" data-metric="avgFloors">
+            <strong>평균 층수</strong>
+            <span>건물별 평균 층수</span>
+          </button>
+          <button type="button" class="metric-button" data-metric="floorArea">
+            <strong>연면적</strong>
+            <span>건물별 연면적</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="panel-section compact">
+        <div class="section-head">
+          <h2>범례</h2>
+          <span class="legend-caption" id="legendMetricName">건축물 수</span>
+        </div>
+        <div class="legend-scale" id="legendScale"></div>
+      </div>
+    </aside>
+
+    <main class="map-stage">
+      <div id="map"></div>
+      <div class="floating-card summary-strip">
+        <div class="mini-stat">
+          <span>건축물</span>
+          <strong id="heroBuildingCount">-</strong>
+        </div>
+        <div class="mini-stat">
+          <span>연면적</span>
+          <strong id="heroFloorArea">-</strong>
+        </div>
+        <div class="mini-stat">
+          <span>평균 층수</span>
+          <strong id="heroAvgFloors">-</strong>
+        </div>
+      </div>
+      <div class="floating-card loading-card" id="loadingCard">데이터를 불러오는 중입니다.</div>
+    </main>
+
+    <aside class="side-panel right-panel">
+      <div class="panel-section">
+        <div class="section-head">
+          <h2>현재 지표</h2>
+          <span class="metric-tag" id="currentMetricTag">건축물 수</span>
+        </div>
+        <div class="focus-card">
+          <p id="currentMetricDescription">송파구 각 법정동의 건축물 수를 비교합니다.</p>
+          <div class="focus-value" id="currentMetricValue">-</div>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-head">
+          <h2>그래프</h2>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="useChart"></canvas>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-head">
+          <h2>선택 동 정보</h2>
+        </div>
+        <div class="dong-detail" id="dongDetail">
+          <h3>지도를 클릭해 법정동을 선택하세요.</h3>
+          <p>동별 건축물 수, 연면적, 세대수와 주요 용도를 바로 확인할 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="panel-section list-section">
+        <div class="section-head">
+          <h2>동별 순위</h2>
+        </div>
+        <div class="ranking-list" id="rankingList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="./vendor/leaflet.js"></script>
+  <script src="./vendor/chart.umd.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

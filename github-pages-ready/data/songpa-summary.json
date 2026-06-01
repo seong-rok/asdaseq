@@ -1,0 +1,942 @@
+﻿{
+    "updatedAt":  "2026-05-26 15:31:01",
+    "source":  {
+                   "buildingRegister":  "03. 표제부_20260526145018.csv",
+                   "parcelRegister":  "05. 부속지번_20260526145123.csv",
+                   "districtBoundary":  "LSMD_CONT_LDREG_서울_송파구.zip",
+                   "dongBoundary":  "LSMD_ADM_SECT_UMD_서울 (1).zip"
+               },
+    "summary":  {
+                    "totalBuildings":  24211,
+                    "totalFloorArea":  42633011.6,
+                    "avgFloors":  4.8,
+                    "avgHeight":  17.9,
+                    "households":  219445,
+                    "families":  27862
+                },
+    "useCounts":  [
+                      {
+                          "name":  "공동주택",
+                          "count":  11024
+                      },
+                      {
+                          "name":  "단독주택",
+                          "count":  6831
+                      },
+                      {
+                          "name":  "제2종근린생활시설",
+                          "count":  2617
+                      },
+                      {
+                          "name":  "제1종근린생활시설",
+                          "count":  2083
+                      },
+                      {
+                          "name":  "업무시설",
+                          "count":  454
+                      },
+                      {
+                          "name":  "교육연구시설",
+                          "count":  411
+                      },
+                      {
+                          "name":  "노유자시설",
+                          "count":  140
+                      },
+                      {
+                          "name":  "자동차관련시설",
+                          "count":  130
+                      },
+                      {
+                          "name":  "종교시설",
+                          "count":  97
+                      },
+                      {
+                          "name":  "판매시설",
+                          "count":  73
+                      },
+                      {
+                          "name":  "숙박시설",
+                          "count":  72
+                      },
+                      {
+                          "name":  "의료시설",
+                          "count":  66
+                      }
+                  ],
+    "approvedByYear":  [
+                           {
+                               "year":  1962,
+                               "count":  1
+                           },
+                           {
+                               "year":  1963,
+                               "count":  8
+                           },
+                           {
+                               "year":  1964,
+                               "count":  1
+                           },
+                           {
+                               "year":  1965,
+                               "count":  4
+                           },
+                           {
+                               "year":  1966,
+                               "count":  3
+                           },
+                           {
+                               "year":  1967,
+                               "count":  5
+                           },
+                           {
+                               "year":  1968,
+                               "count":  7
+                           },
+                           {
+                               "year":  1969,
+                               "count":  9
+                           },
+                           {
+                               "year":  1970,
+                               "count":  29
+                           },
+                           {
+                               "year":  1971,
+                               "count":  65
+                           },
+                           {
+                               "year":  1972,
+                               "count":  10
+                           },
+                           {
+                               "year":  1973,
+                               "count":  29
+                           },
+                           {
+                               "year":  1974,
+                               "count":  40
+                           },
+                           {
+                               "year":  1975,
+                               "count":  36
+                           },
+                           {
+                               "year":  1976,
+                               "count":  84
+                           },
+                           {
+                               "year":  1977,
+                               "count":  55
+                           },
+                           {
+                               "year":  1978,
+                               "count":  104
+                           },
+                           {
+                               "year":  1979,
+                               "count":  96
+                           },
+                           {
+                               "year":  1980,
+                               "count":  125
+                           },
+                           {
+                               "year":  1981,
+                               "count":  186
+                           },
+                           {
+                               "year":  1982,
+                               "count":  188
+                           },
+                           {
+                               "year":  1983,
+                               "count":  408
+                           },
+                           {
+                               "year":  1984,
+                               "count":  366
+                           },
+                           {
+                               "year":  1985,
+                               "count":  517
+                           },
+                           {
+                               "year":  1986,
+                               "count":  573
+                           },
+                           {
+                               "year":  1987,
+                               "count":  734
+                           },
+                           {
+                               "year":  1988,
+                               "count":  1478
+                           },
+                           {
+                               "year":  1989,
+                               "count":  1038
+                           },
+                           {
+                               "year":  1990,
+                               "count":  1079
+                           },
+                           {
+                               "year":  1991,
+                               "count":  1140
+                           },
+                           {
+                               "year":  1992,
+                               "count":  762
+                           },
+                           {
+                               "year":  1993,
+                               "count":  840
+                           },
+                           {
+                               "year":  1994,
+                               "count":  588
+                           },
+                           {
+                               "year":  1995,
+                               "count":  537
+                           },
+                           {
+                               "year":  1996,
+                               "count":  674
+                           },
+                           {
+                               "year":  1997,
+                               "count":  677
+                           },
+                           {
+                               "year":  1998,
+                               "count":  202
+                           },
+                           {
+                               "year":  1999,
+                               "count":  115
+                           },
+                           {
+                               "year":  2000,
+                               "count":  195
+                           },
+                           {
+                               "year":  2001,
+                               "count":  482
+                           },
+                           {
+                               "year":  2002,
+                               "count":  1211
+                           },
+                           {
+                               "year":  2003,
+                               "count":  1094
+                           },
+                           {
+                               "year":  2004,
+                               "count":  1028
+                           },
+                           {
+                               "year":  2005,
+                               "count":  294
+                           },
+                           {
+                               "year":  2006,
+                               "count":  346
+                           },
+                           {
+                               "year":  2007,
+                               "count":  407
+                           },
+                           {
+                               "year":  2008,
+                               "count":  700
+                           },
+                           {
+                               "year":  2009,
+                               "count":  161
+                           },
+                           {
+                               "year":  2010,
+                               "count":  243
+                           },
+                           {
+                               "year":  2011,
+                               "count":  374
+                           },
+                           {
+                               "year":  2012,
+                               "count":  368
+                           },
+                           {
+                               "year":  2013,
+                               "count":  361
+                           },
+                           {
+                               "year":  2014,
+                               "count":  267
+                           },
+                           {
+                               "year":  2015,
+                               "count":  403
+                           },
+                           {
+                               "year":  2016,
+                               "count":  543
+                           },
+                           {
+                               "year":  2017,
+                               "count":  483
+                           },
+                           {
+                               "year":  2018,
+                               "count":  505
+                           },
+                           {
+                               "year":  2019,
+                               "count":  313
+                           },
+                           {
+                               "year":  2020,
+                               "count":  274
+                           },
+                           {
+                               "year":  2021,
+                               "count":  345
+                           },
+                           {
+                               "year":  2022,
+                               "count":  226
+                           },
+                           {
+                               "year":  2023,
+                               "count":  187
+                           },
+                           {
+                               "year":  2024,
+                               "count":  142
+                           },
+                           {
+                               "year":  2025,
+                               "count":  90
+                           },
+                           {
+                               "year":  2026,
+                               "count":  33
+                           }
+                       ],
+    "byDong":  [
+                   {
+                       "code":  "1171011100",
+                       "shortCode":  "11100",
+                       "name":  "방이동",
+                       "buildingCount":  2471,
+                       "totalFloorArea":  3961844.7,
+                       "avgFloors":  5.2,
+                       "avgHeight":  16.8,
+                       "households":  18957,
+                       "families":  2148,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  1248
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  357
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  354
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  204
+                                       },
+                                       {
+                                           "name":  "업무시설",
+                                           "count":  113
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010900",
+                       "shortCode":  "10900",
+                       "name":  "장지동",
+                       "buildingCount":  670,
+                       "totalFloorArea":  2991650,
+                       "avgFloors":  6,
+                       "avgHeight":  26.3,
+                       "households":  14964,
+                       "families":  49,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  453
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  43
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  42
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  31
+                                       },
+                                       {
+                                           "name":  "자동차관련시설",
+                                           "count":  30
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010800",
+                       "shortCode":  "10800",
+                       "name":  "문정동",
+                       "buildingCount":  1712,
+                       "totalFloorArea":  6029840.1,
+                       "avgFloors":  5.6,
+                       "avgHeight":  18.8,
+                       "households":  20691,
+                       "families":  1127,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  829
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  299
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  243
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  184
+                                       },
+                                       {
+                                           "name":  "업무시설",
+                                           "count":  64
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171011400",
+                       "shortCode":  "11400",
+                       "name":  "마천동",
+                       "buildingCount":  3010,
+                       "totalFloorArea":  1393601.1,
+                       "avgFloors":  2.8,
+                       "avgHeight":  12.1,
+                       "households":  8611,
+                       "families":  4497,
+                       "topUses":  [
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  1755
+                                       },
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  775
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  269
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  138
+                                       },
+                                       {
+                                           "name":  "노유자시설",
+                                           "count":  23
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171011300",
+                       "shortCode":  "11300",
+                       "name":  "거여동",
+                       "buildingCount":  1674,
+                       "totalFloorArea":  2822086,
+                       "avgFloors":  4.3,
+                       "avgHeight":  18.5,
+                       "households":  16226,
+                       "families":  2351,
+                       "topUses":  [
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  760
+                                       },
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  565
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  140
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  133
+                                       },
+                                       {
+                                           "name":  "교육연구시설",
+                                           "count":  19
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171011200",
+                       "shortCode":  "11200",
+                       "name":  "오금동",
+                       "buildingCount":  1563,
+                       "totalFloorArea":  2051492,
+                       "avgFloors":  4.5,
+                       "avgHeight":  27.4,
+                       "households":  13238,
+                       "families":  1229,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  748
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  321
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  205
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  162
+                                       },
+                                       {
+                                           "name":  "교육연구시설",
+                                           "count":  38
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010700",
+                       "shortCode":  "10700",
+                       "name":  "가락동",
+                       "buildingCount":  2431,
+                       "totalFloorArea":  5469882.7,
+                       "avgFloors":  5.6,
+                       "avgHeight":  19.7,
+                       "households":  28311,
+                       "families":  1624,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  1111
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  455
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  395
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  270
+                                       },
+                                       {
+                                           "name":  "업무시설",
+                                           "count":  65
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010300",
+                       "shortCode":  "10300",
+                       "name":  "풍납동",
+                       "buildingCount":  1911,
+                       "totalFloorArea":  2146827,
+                       "avgFloors":  3.3,
+                       "avgHeight":  12.7,
+                       "households":  9699,
+                       "families":  3903,
+                       "topUses":  [
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  1147
+                                       },
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  370
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  171
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  120
+                                       },
+                                       {
+                                           "name":  "교육연구시설",
+                                           "count":  34
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010200",
+                       "shortCode":  "10200",
+                       "name":  "신천동",
+                       "buildingCount":  190,
+                       "totalFloorArea":  4058796.1,
+                       "avgFloors":  17.7,
+                       "avgHeight":  68.4,
+                       "households":  12992,
+                       "families":  2,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  131
+                                       },
+                                       {
+                                           "name":  "업무시설",
+                                           "count":  14
+                                       },
+                                       {
+                                           "name":  "교육연구시설",
+                                           "count":  13
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  7
+                                       },
+                                       {
+                                           "name":  "판매시설",
+                                           "count":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010100",
+                       "shortCode":  "10100",
+                       "name":  "잠실동",
+                       "buildingCount":  2414,
+                       "totalFloorArea":  6853653.7,
+                       "avgFloors":  6.7,
+                       "avgHeight":  21.9,
+                       "households":  36565,
+                       "families":  3191,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  1222
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  504
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  295
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  188
+                                       },
+                                       {
+                                           "name":  "교육연구시설",
+                                           "count":  50
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010600",
+                       "shortCode":  "10600",
+                       "name":  "삼전동",
+                       "buildingCount":  1938,
+                       "totalFloorArea":  1214757.4,
+                       "avgFloors":  4.5,
+                       "avgHeight":  14,
+                       "households":  11414,
+                       "families":  3005,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  1200
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  384
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  169
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  101
+                                       },
+                                       {
+                                           "name":  "교육연구시설",
+                                           "count":  24
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010500",
+                       "shortCode":  "10500",
+                       "name":  "석촌동",
+                       "buildingCount":  2140,
+                       "totalFloorArea":  1487801.8,
+                       "avgFloors":  4.5,
+                       "avgHeight":  14.4,
+                       "households":  11939,
+                       "families":  2609,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  1207
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  409
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  262
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  176
+                                       },
+                                       {
+                                           "name":  "업무시설",
+                                           "count":  37
+                                       }
+                                   ]
+                   },
+                   {
+                       "code":  "1171010400",
+                       "shortCode":  "10400",
+                       "name":  "송파동",
+                       "buildingCount":  2087,
+                       "totalFloorArea":  2150779,
+                       "avgFloors":  4.7,
+                       "avgHeight":  15.3,
+                       "households":  15838,
+                       "families":  2127,
+                       "topUses":  [
+                                       {
+                                           "name":  "공동주택",
+                                           "count":  1165
+                                       },
+                                       {
+                                           "name":  "단독주택",
+                                           "count":  398
+                                       },
+                                       {
+                                           "name":  "제2종근린생활시설",
+                                           "count":  257
+                                       },
+                                       {
+                                           "name":  "제1종근린생활시설",
+                                           "count":  176
+                                       },
+                                       {
+                                           "name":  "업무시설",
+                                           "count":  33
+                                       }
+                                   ]
+                   }
+               ],
+    "topBuildings":  [
+                         {
+                             "name":  "가든파이브라이프",
+                             "address":  "서울특별시 송파구 충민로 66 (문정동)",
+                             "dong":  "문정동",
+                             "use":  "판매시설",
+                             "floorArea":  426785.2,
+                             "floors":  11,
+                             "approvalDate":  "2008-12-19"
+                         },
+                         {
+                             "name":  "롯데월드타워앤드롯데월드몰",
+                             "address":  "서울특별시 송파구 올림픽로 300 (신천동)",
+                             "dong":  "신천동",
+                             "use":  "업무시설",
+                             "floorArea":  420309.5,
+                             "floors":  123,
+                             "approvalDate":  "2017-02-09"
+                         },
+                         {
+                             "name":  "잠실엘스",
+                             "address":  "서울특별시 송파구 올림픽로 99 (잠실동)",
+                             "dong":  "잠실동",
+                             "use":  "공동주택",
+                             "floorArea":  313672,
+                             "floors":  0,
+                             "approvalDate":  "2008-09-30"
+                         },
+                         {
+                             "name":  "서울복합물류",
+                             "address":  "서울특별시 송파구 송파대로 55 (장지동)",
+                             "dong":  "장지동",
+                             "use":  "창고시설",
+                             "floorArea":  301300.7,
+                             "floors":  8,
+                             "approvalDate":  "2015-06-30"
+                         },
+                         {
+                             "name":  "가든파이브툴",
+                             "address":  "서울특별시 송파구 충민로 10 (문정동)",
+                             "dong":  "문정동",
+                             "use":  "판매시설",
+                             "floorArea":  274056.7,
+                             "floors":  10,
+                             "approvalDate":  "2008-12-03"
+                         },
+                         {
+                             "name":  "갤러리아팰리스",
+                             "address":  "서울특별시 송파구 올림픽로 212 (잠실동)",
+                             "dong":  "잠실동",
+                             "use":  "공동주택",
+                             "floorArea":  265791.6,
+                             "floors":  46,
+                             "approvalDate":  "2005-01-11"
+                         },
+                         {
+                             "name":  "롯데캐슬골드",
+                             "address":  "서울특별시 송파구 올림픽로 269 (신천동)",
+                             "dong":  "신천동",
+                             "use":  "공동주택",
+                             "floorArea":  243460.9,
+                             "floors":  37,
+                             "approvalDate":  "2005-11-22"
+                         },
+                         {
+                             "name":  "서울특별시 송파구 양재대로 932 (가락동)",
+                             "address":  "서울특별시 송파구 양재대로 932 (가락동)",
+                             "dong":  "가락동",
+                             "use":  "판매시설",
+                             "floorArea":  187693.1,
+                             "floors":  5,
+                             "approvalDate":  "1986-12-31"
+                         },
+                         {
+                             "name":  "트리지움",
+                             "address":  "서울특별시 송파구 잠실로 62 (잠실동)",
+                             "dong":  "잠실동",
+                             "use":  "공동주택",
+                             "floorArea":  180027.3,
+                             "floors":  0,
+                             "approvalDate":  "2007-08-24"
+                         },
+                         {
+                             "name":  "롯데월드",
+                             "address":  "서울특별시 송파구 올림픽로 240 (잠실동)",
+                             "dong":  "잠실동",
+                             "use":  "위락시설",
+                             "floorArea":  165707.6,
+                             "floors":  6,
+                             "approvalDate":  "1989-06-26"
+                         },
+                         {
+                             "name":  "파크리오",
+                             "address":  "서울특별시 송파구 올림픽로 435 (신천동)",
+                             "dong":  "신천동",
+                             "use":  "공동주택",
+                             "floorArea":  164679.2,
+                             "floors":  0,
+                             "approvalDate":  "2008-11-12"
+                         },
+                         {
+                             "name":  "롯데월드타워앤드롯데월드몰",
+                             "address":  "서울특별시 송파구 올림픽로 300 (신천동)",
+                             "dong":  "신천동",
+                             "use":  "판매시설",
+                             "floorArea":  162587.7,
+                             "floors":  12,
+                             "approvalDate":  "2017-02-09"
+                         },
+                         {
+                             "name":  "문정역SKV1",
+                             "address":  "서울특별시 송파구 법원로 128 (문정동)",
+                             "dong":  "문정동",
+                             "use":  "공장",
+                             "floorArea":  150314.6,
+                             "floors":  17,
+                             "approvalDate":  "2017-11-24"
+                         },
+                         {
+                             "name":  "KT송파타워",
+                             "address":  "서울특별시 송파구 잠실로 209 (신천동)",
+                             "dong":  "신천동",
+                             "use":  "숙박시설",
+                             "floorArea":  132134,
+                             "floors":  32,
+                             "approvalDate":  "2021-06-30"
+                         },
+                         {
+                             "name":  "가락몰",
+                             "address":  "서울특별시 송파구 양재대로 932 (가락동)",
+                             "dong":  "가락동",
+                             "use":  "판매시설",
+                             "floorArea":  126200.8,
+                             "floors":  4,
+                             "approvalDate":  "2015-06-30"
+                         },
+                         {
+                             "name":  "문정역테라타워",
+                             "address":  "서울특별시 송파구 송파대로 167 (문정동)",
+                             "dong":  "문정동",
+                             "use":  "공장",
+                             "floorArea":  120144,
+                             "floors":  16,
+                             "approvalDate":  "2016-10-05"
+                         },
+                         {
+                             "name":  "가든파이브웍스",
+                             "address":  "서울특별시 송파구 충민로 52 (문정동)",
+                             "dong":  "문정동",
+                             "use":  "공장",
+                             "floorArea":  119537.8,
+                             "floors":  10,
+                             "approvalDate":  "2008-10-16"
+                         },
+                         {
+                             "name":  "헬리오시티",
+                             "address":  "서울특별시 송파구 송파대로 345 (가락동)",
+                             "dong":  "가락동",
+                             "use":  "공동주택",
+                             "floorArea":  119119.6,
+                             "floors":  1,
+                             "approvalDate":  "2018-12-28"
+                         },
+                         {
+                             "name":  "헬리오시티",
+                             "address":  "서울특별시 송파구 송파대로 345 (가락동)",
+                             "dong":  "가락동",
+                             "use":  "공동주택",
+                             "floorArea":  114365.3,
+                             "floors":  1,
+                             "approvalDate":  "2018-12-28"
+                         },
+                         {
+                             "name":  "서울아산병원",
+                             "address":  "서울특별시 송파구 올림픽로43길 88 (풍납동)",
+                             "dong":  "풍납동",
+                             "use":  "의료시설",
+                             "floorArea":  113711.1,
+                             "floors":  18,
+                             "approvalDate":  "1995-05-01"
+                         }
+                     ]
+}
